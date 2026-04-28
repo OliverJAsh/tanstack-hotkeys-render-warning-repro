@@ -1,0 +1,17 @@
+{
+	"name": "tanstack-hotkeys-render-warning-repro",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite"
+	},
+	"dependencies": {
+		"@tanstack/react-hotkeys": "0.10.0",
+		"@vitejs/plugin-react": "latest",
+		"vite": "latest",
+		"typescript": "latest",
+		"react": "latest",
+		"react-dom": "latest"
+	},
+	"devDependencies": {}
+}
